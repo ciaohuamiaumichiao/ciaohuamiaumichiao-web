@@ -33,6 +33,12 @@ Kimi Chang (張正杰, Cheng-Chieh Chang) is a Taipei-based director and produce
 - 國度豐收協會 媒體與特會演出項目製作。
 - 曾協助教會影像媒體與製作諮詢：台北靈糧堂、台北真道教會、夏凱納靈糧堂、高雄靈糧堂、台南活水基督教會、忠勇教會、鳳山活泉靈糧堂、約珥靈糧堂、大坪林福音靈糧堂、台北靈糧堂中山福音中心、the Hope、安平靈糧堂。
 
+## Video Podcast 製作與陪跑
+
+https://ciaohua.genesis131.com/podcast
+
+張正杰的 Video Podcast 服務頁。作品：Mission On Air 宣教事（製作統籌，每週一）、放學後 SHOW（節目統籌，每週四，六平台同步）、《花卉一家四口的每一天》（本人與安卉卉主持，2020 年 9 月到 2022 年 9 月共 35 集，https://podcasts.apple.com/tw/podcast/id1531363179）。三種陪法：先聊一次（初次諮詢 NT$5,000，聊完附現況與建議）、陪你自己做（從定位、器材、錄影、剪接到上架的陪跑，依集數與週期報價）、整季交給我們（節目製作，以季報價）。適合想把理念與熱情講成節目的個人、教會與學校等團體、想錄下家庭日常的人，以及想把聲音 Podcast 加上影像的人。之後也會寄送做節目的 Podcast 筆記。
+
 ## 影像陪伴計畫
 
 https://ciaohua.genesis131.com/companion
@@ -42,7 +48,7 @@ https://ciaohua.genesis131.com/companion
 ## 服務項目
 
 - [影像製作](https://ciaohua.genesis131.com/#services): 企業形象片、紀錄片、展覽紀錄、活動側拍。從企劃、拍攝到剪完交片。專案報價 NT$50,000 起。
-- [節目製作](https://ciaohua.genesis131.com/#services): Video Podcast 與系列節目。節目定位、季度企劃、錄影、後製、多平台上架，含節目官網、章節時間碼與各平台社群文案。以季為單位專案報價。
+- [節目製作](https://ciaohua.genesis131.com/podcast): Video Podcast 與系列節目。節目定位、季度企劃、錄影、後製、多平台上架，含節目官網、章節時間碼與各平台社群文案。以季為單位專案報價。
 - [直播與轉播統籌](https://ciaohua.genesis131.com/#services): 三機 EFP 現場切換、YouTube／Facebook 等多平台同步直播、備援網路與自建即時訊號監控系統。單場專案報價 NT$60,000 起。
 - [創意數位建置](https://ciaohua.genesis131.com/#services): 品牌官網與節目網站、管理系統與排班平台、影音硬體規劃與建置、數位工作流程規劃。網站建置 NT$60,000 起 + 維護方案。
 - [影像與藝術顧問](https://ciaohua.genesis131.com/#services): 展覽策劃與藝術指導、影像團隊組建與培訓、短影音內容策略顧問（Reels / Shorts / TikTok）、社群團隊成長陪跑顧問、品牌視覺策略。初次諮詢 NT$5,000。
@@ -84,6 +90,7 @@ https://ciaohua.genesis131.com/companion
 ## 主要頁面
 
 - [首頁](https://ciaohua.genesis131.com/): 個人品牌形象頁，含自我介紹、進行中狀態、2026 案例、服務項目、作品影像、經歷、社群、聯絡資訊
+- [Video Podcast](https://ciaohua.genesis131.com/podcast): Video Podcast 諮詢、陪跑與整季製作，含三檔節目作品與聯絡方式
 - [排班陪跑](https://ciaohua.genesis131.com/rotation): 教會/服事團隊排班系統陪伴建置服務，含流程、FAQ、共創首發方案與聯絡方式
 - [寫作](https://ciaohua.genesis131.com/writing): 文章列表與電子報訂閱
 - [工具實測](https://ciaohua.genesis131.com/tools): 張正杰自己付費使用的影像與 AI 工具心得，部分為聯盟連結，每頁皆標示

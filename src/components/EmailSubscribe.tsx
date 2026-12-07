@@ -19,10 +19,17 @@ import { useState } from "react";
 const SUBSTACK_PUBLICATION = "ciaohuamiaumichiao";
 const SUBSTACK_API = `https://${SUBSTACK_PUBLICATION}.substack.com/api/v1/free`;
 
+const DEFAULT_TITLE = "新文章上線時通知我";
+const DEFAULT_DESC = "有新文章的時候寄給你，一個月頂多兩封，大多是拍片、上課、做品牌的時候突然想到的事。";
+
 export function EmailSubscribe({
   variant = "inline",
+  title = DEFAULT_TITLE,
+  desc = DEFAULT_DESC,
 }: {
   variant?: "inline" | "section";
+  title?: string;
+  desc?: string;
 }) {
   if (variant === "section") {
     return (
@@ -32,10 +39,10 @@ export function EmailSubscribe({
             Newsletter
           </p>
           <h2 className="text-2xl font-light tracking-tight sm:text-3xl">
-            新文章上線時通知我
+            {title}
           </h2>
           <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted">
-            有新文章的時候寄給你，一個月頂多兩封，大多是拍片、上課、做品牌的時候突然想到的事。
+            {desc}
           </p>
           <SubscribeForm size="lg" />
         </div>
@@ -45,10 +52,8 @@ export function EmailSubscribe({
 
   return (
     <div className="frame-marks border border-border/40 bg-surface/50 p-6">
-      <h3 className="text-base font-light tracking-tight">新文章上線時通知我</h3>
-      <p className="mt-2 text-xs leading-relaxed text-muted">
-        有新文章的時候寄給你，一個月頂多兩封，大多是拍片、上課、做品牌的時候突然想到的事。
-      </p>
+      <h3 className="text-base font-light tracking-tight">{title}</h3>
+      <p className="mt-2 text-xs leading-relaxed text-muted">{desc}</p>
       <SubscribeForm size="sm" />
     </div>
   );

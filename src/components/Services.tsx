@@ -36,6 +36,7 @@ const services = [
       { label: "一季結束回頭看", desc: "看數據，調下一季" },
     ],
     price: "以季報價",
+    more: { href: "/podcast", label: "看 Video Podcast 怎麼做 →" },
   },
   {
     number: "UNIT 03",
@@ -138,6 +139,15 @@ export function Services() {
                     ))}
                   </ol>
                 </div>
+
+                {"more" in service && service.more && (
+                  <a
+                    href={service.more.href}
+                    className="mt-6 inline-block font-mono text-[10px] tracking-[0.15em] text-accent transition-colors hover:text-foreground"
+                  >
+                    {service.more.label}
+                  </a>
+                )}
 
                 <div className="mt-6 flex items-baseline justify-between border-t border-border/40 pt-5">
                   <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted">

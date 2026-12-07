@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { "zh-Hant": BASE_URL, en: `${BASE_URL}/en` } },
     },
     {
+      url: `${BASE_URL}/podcast`,
+      lastModified: new Date("2026-12-01"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${BASE_URL}/companion`,
       lastModified: new Date("2026-11-05"),
       changeFrequency: "monthly",
