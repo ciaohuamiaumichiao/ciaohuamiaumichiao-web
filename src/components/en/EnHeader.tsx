@@ -15,16 +15,6 @@ export function EnHeader({ zhHref = "/" }: { zhHref?: string } = {}) {
   const resolve = (href: string) => (href.startsWith("#") && pathname !== "/en" ? `/en${href}` : href);
   const [scrolled, setScrolled] = useState(false);
 
-  /* 根 layout 的 <html> 是 zh-Hant；英文頁改成 en，離開時還原，讓螢幕閱讀器用對語言 */
-  useEffect(() => {
-    const html = document.documentElement;
-    const prev = html.lang;
-    html.lang = "en";
-    return () => {
-      html.lang = prev;
-    };
-  }, []);
-
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
     window.addEventListener("scroll", onScroll, { passive: true });

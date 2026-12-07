@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "../globals.css";
 import { BASE_URL, SITE_NAME, personNode, orgNodes, websiteNode } from "@/lib/site";
 
 export const metadata: Metadata = {
