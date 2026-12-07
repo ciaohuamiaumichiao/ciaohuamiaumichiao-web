@@ -4,13 +4,14 @@ import { FadeIn, FadeInStagger, FadeInItem } from "@/components/FadeIn";
 import { SectionSlate } from "@/components/SectionSlate";
 import { IconBoard, IconChurch, IconChat } from "@/components/Icons";
 import { FAQS } from "./data";
+import { lineMessage, mailto } from "@/lib/site";
 
 /* 排班陪跑：對外服務頁。
    從 HOLYWOOD Rotation（自己團隊的真實系統）長出來的陪伴建置服務。 */
 
-const LINE_URL = `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(
+const LINE_URL = lineMessage(
   "你好，我想了解排班陪跑：我們是＿＿教會/團隊，服事團隊大約＿＿人，目前排班的方式是＿＿。"
-)}`;
+);
 
 const DEMO_URL = "https://holywoodrotation.vercel.app/landing/pop";
 const TOUR_URL = "https://holywoodrotation.vercel.app/present";
@@ -224,7 +225,7 @@ export function RotationContent() {
                   LINE@ 小花貓咪叫 →
                 </a>
                 <a
-                  href="mailto:ciaohuamiaumichiao@gmail.com?subject=%E6%8E%92%E7%8F%AD%E9%99%AA%E8%B7%91%E8%AB%AE%E8%A9%A2"
+                  href={mailto("排班陪跑諮詢")}
                   className="border border-border px-8 py-4 text-sm tracking-wide text-muted transition-colors hover:border-accent/40 hover:text-foreground"
                 >
                   或寫信給我

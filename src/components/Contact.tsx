@@ -2,22 +2,23 @@
 
 import { FadeIn } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
+import { CONTACT, mailto } from "@/lib/site";
 
 const contactLinks = [
   {
     label: "Email",
-    value: "ciaohuamiaumichiao@gmail.com",
-    href: "mailto:ciaohuamiaumichiao@gmail.com",
+    value: CONTACT.email,
+    href: mailto(),
   },
   {
     label: "LINE@",
-    value: "@097eutou 小花貓咪叫",
-    href: "https://line.me/R/ti/p/@097eutou",
+    value: `${CONTACT.lineId} 小花貓咪叫`,
+    href: CONTACT.line,
   },
   {
     label: "Instagram",
-    value: "@ciaohuamiaumichiao",
-    href: "https://www.instagram.com/ciaohuamiaumichiao",
+    value: CONTACT.instagramHandle,
+    href: CONTACT.instagram,
   },
   {
     label: "YouTube",

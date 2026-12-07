@@ -1,4 +1,4 @@
-import { BASE_URL, PERSON_ID, WEBSITE_ID } from "@/lib/site";
+import { BASE_URL, PERSON_ID, WEBSITE_ID, CONTACT } from "@/lib/site";
 
 /* 首頁專屬的結構化資料：個人檔案頁、服務、代表作、FAQ。
    內容要跟頁面上看得到的文字一致，改作品或服務時兩邊一起改。 */
@@ -97,7 +97,7 @@ const faqs: [string, string][] = [
   ],
   [
     "怎麼聯絡張正杰？",
-    "LINE 官方帳號 @097eutou，Email ciaohuamiaumichiao@gmail.com，或 Instagram @ciaohuamiaumichiao。",
+    `LINE 官方帳號 ${CONTACT.lineId}，Email ${CONTACT.email}，或 Instagram ${CONTACT.instagramHandle}。`,
   ],
 ];
 

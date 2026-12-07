@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { SectionSlate } from "./SectionSlate";
+import { CONTACT } from "@/lib/site";
 
 // Behold widget ID — 設定步驟：
 // 1. 前往 https://behold.so 免費註冊
@@ -43,7 +44,7 @@ export function InstagramFeed() {
           ) : (
             // 尚未設定 Behold — 顯示 placeholder 連結
             <a
-              href="https://www.instagram.com/ciaohuamiaumichiao"
+              href={CONTACT.instagram}
               target="_blank"
               rel="noopener noreferrer"
               className="group block"
@@ -81,7 +82,7 @@ export function InstagramFeed() {
 
         <div className="mt-8 text-right">
           <a
-            href="https://www.instagram.com/ciaohuamiaumichiao"
+            href={CONTACT.instagram}
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted transition-colors hover:text-accent"

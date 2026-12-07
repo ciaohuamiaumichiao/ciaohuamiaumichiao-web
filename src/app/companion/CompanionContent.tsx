@@ -4,13 +4,14 @@ import Link from "next/link";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/FadeIn";
 import { SectionSlate } from "@/components/SectionSlate";
 import { IconCamera, IconChurch, IconCap, IconBook, IconChat } from "@/components/Icons";
+import { lineMessage, mailto } from "@/lib/site";
 
 /* 影像陪伴計畫：把這幾年陪伴性質的工作收在一起，
    未來往公益協會走，現在先用來找一起做的人。 */
 
-const LINE_URL = `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(
+const LINE_URL = lineMessage(
   "你好，我想聊聊影像陪伴：我們是＿＿，想一起做的事是＿＿。"
-)}`;
+);
 
 const works: {
   icon: typeof IconCamera;
@@ -215,7 +216,7 @@ export function CompanionContent() {
                   LINE@ 小花貓咪叫 →
                 </a>
                 <a
-                  href="mailto:ciaohuamiaumichiao@gmail.com?subject=%E5%BD%B1%E5%83%8F%E9%99%AA%E4%BC%B4"
+                  href={mailto("影像陪伴")}
                   className="border border-border px-8 py-4 text-sm tracking-wide text-muted transition-colors hover:border-accent/40 hover:text-foreground"
                 >
                   或寫信給我

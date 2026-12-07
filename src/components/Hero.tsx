@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { CONTACT } from "@/lib/site";
 
 const ease = [0.25, 0.1, 0, 1] as const;
 
@@ -185,7 +186,7 @@ export function Hero() {
             影像陪伴
           </a>
           <a
-            href="https://line.me/R/ti/p/@097eutou"
+            href={CONTACT.line}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#06C755] px-7 py-3 font-mono text-[10px] uppercase tracking-[0.15em] font-medium text-white transition-opacity hover:opacity-90"

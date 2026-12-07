@@ -1,7 +1,9 @@
+import { CONTACT } from "@/lib/site";
+
 /* 英文版 FAQ：頁面上看得到的問答與 FAQPage JSON-LD 共用同一份，改一處兩邊一起變。
    事實以中文首頁與 LinkedIn 為準，英文能力照正杰說的寫（書面專業、口說對話程度）。 */
 
-export const EMAIL = "ciaohuamiaumichiao@gmail.com";
+export const EMAIL = CONTACT.email;
 export const LINKEDIN = "https://www.linkedin.com/in/chengchieh-chang-0296aa35/";
 /* 英文 showreel（YouTube 不公開，2026-11-25 上傳） */
 export const REEL_ID = "euHnnKluS0Y";

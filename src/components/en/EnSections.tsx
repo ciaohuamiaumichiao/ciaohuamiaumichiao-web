@@ -7,6 +7,7 @@ import { FadeIn, FadeInStagger, FadeInItem } from "../FadeIn";
 import { SectionSlate } from "../SectionSlate";
 import { IconCamera, IconMic, IconAntenna, IconMonitor } from "../Icons";
 import { EMAIL, LINKEDIN, REEL_ID, enFaq } from "./faq";
+import { CONTACT } from "@/lib/site";
 
 /* 英文版首頁的各區塊。對象是美國公司的招募人員與製作人：
    講成果、講怎麼遠端合作，不放台幣報價。事實以中文版首頁為準，改作品時兩邊一起改。 */
@@ -371,7 +372,7 @@ const contactLinks = [
   { label: "Email", value: EMAIL, href: `mailto:${EMAIL}` },
   { label: "LinkedIn", value: "ChengChieh (Kimi) Chang", href: LINKEDIN },
   { label: "YouTube", value: "ciaohuamiaumichiao", href: "https://www.youtube.com/channel/UCfxcum7XC4qB-jFbH1qjE-Q" },
-  { label: "Instagram", value: "@ciaohuamiaumichiao", href: "https://www.instagram.com/ciaohuamiaumichiao" },
+  { label: "Instagram", value: CONTACT.instagramHandle, href: CONTACT.instagram },
 ];
 
 export function EnContact() {

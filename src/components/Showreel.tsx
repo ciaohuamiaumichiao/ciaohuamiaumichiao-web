@@ -2,6 +2,7 @@
 
 import { FadeIn } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
+import { CONTACT } from "@/lib/site";
 
 /* 頻道長片上傳清單 = 頻道 ID 的 UC 換成 UULF（不含 Shorts） */
 const channels = [
@@ -125,7 +126,7 @@ export function Showreel() {
               想看更多，或想聊聊合作？
             </p>
             <a
-              href="https://line.me/R/ti/p/@097eutou"
+              href={CONTACT.line}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#06C755] px-7 py-3 font-mono text-[10px] uppercase tracking-[0.12em] font-medium text-white transition-opacity hover:opacity-90"

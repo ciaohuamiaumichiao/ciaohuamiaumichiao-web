@@ -4,17 +4,8 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
+import { EN_NAV as navLinks } from "@/lib/routes";
 
-const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Work", href: "#work" },
-  { label: "Capabilities", href: "#capabilities" },
-  { label: "Remote", href: "#remote" },
-  { label: "Reel", href: "#showreel" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Writing", href: "/en/writing" },
-  { label: "Contact", href: "#contact" },
-];
 
 /* zhHref：右上「中文」要切去的中文頁（文章頁傳原文網址，預設中文首頁） */
 export function EnHeader({ zhHref = "/" }: { zhHref?: string } = {}) {

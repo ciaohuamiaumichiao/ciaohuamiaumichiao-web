@@ -12,10 +12,11 @@ import {
   spend,
   stats,
 } from "../data";
+import { lineMessage } from "@/lib/site";
 
-const LINE_URL = `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(
+const LINE_URL = lineMessage(
   "你好，我看了你的 Higgsfield 實測，想問＿＿。"
-)}`;
+);
 
 const FILM_PROMPT = `a frame from a 2014 Japanese film,
 shot on 35mm Fujifilm Eterna 500T motion-picture stock,

@@ -10,10 +10,11 @@ import {
   etherfiStats,
   etherfiTiers,
 } from "../data";
+import { lineMessage } from "@/lib/site";
 
-const LINE_URL = `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(
+const LINE_URL = lineMessage(
   "你好，我看了你的 ether.fi 實測，想問＿＿。"
-)}`;
+);
 
 /* 5/24 那次被拒到扣成功的完整經過，時間是 CSV 裡的 UTC 換成台灣時間 */
 const DECLINE_LOG = [

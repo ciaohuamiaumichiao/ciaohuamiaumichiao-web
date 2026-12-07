@@ -1,12 +1,25 @@
 import fs from "node:fs";
 import path from "node:path";
 import { BASE_URL } from "@/lib/site";
+import { PAGES } from "@/lib/routes";
 import { getAllWritings, getAllWritingsEn, getWriting, getWritingEn, toYmd } from "@/lib/writing";
 
 /* llms.txt：content/llms.md 是手寫的基本介紹，文章清單從 content/writing 自動產生 */
 
 function base(): string {
-  return fs.readFileSync(path.join(process.cwd(), "content", "llms.md"), "utf-8").trimEnd();
+  return fs
+    .readFileSync(path.join(process.cwd(), "content", "llms.md"), "utf-8")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .trimEnd();
+}
+
+/* 主要頁面：從 routes.ts 產生，有填 llms 說明的頁面才列 */
+function pageIndex(): string {
+  const items = PAGES.filter((p) => p.llms).map(
+    (p) => `- [${p.label}](${BASE_URL}${p.path === "/" ? "/" : p.path}): ${p.llms}`
+  );
+  items.push(`- [llms-full.txt](${BASE_URL}/llms-full.txt): 本檔加上所有已發佈文章全文`);
+  return ["## 主要頁面", "", ...items].join("\n");
 }
 
 function writingIndex(): string {
@@ -37,7 +50,7 @@ function writingIndexEn(): string {
 
 export function buildLlms(): string {
   const en = writingIndexEn();
-  return `${base()}\n\n${en ? `${en}\n\n` : ""}${writingIndex()}\n`;
+  return `${base()}\n\n${pageIndex()}\n\n${en ? `${en}\n\n` : ""}${writingIndex()}\n`;
 }
 
 export function buildLlmsFull(): string {

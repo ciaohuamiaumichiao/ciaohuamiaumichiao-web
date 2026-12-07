@@ -8,15 +8,16 @@ import { FadeIn, FadeInStagger, FadeInItem } from "@/components/FadeIn";
 import { SectionSlate } from "@/components/SectionSlate";
 import { EmailSubscribe } from "@/components/EmailSubscribe";
 import { IconMic, IconChat, IconChurch, IconCamera, IconCompass } from "@/components/Icons";
+import { lineMessage, mailto } from "@/lib/site";
 
 /* Video Podcast 頁：用正杰自己做的三檔節目當作品，接 Video Podcast 諮詢、陪跑與整季製作，之後的 Podcast 筆記也從這裡寄。 */
 
 const ease = [0.25, 0.1, 0, 1] as const;
 
-const LINE_URL = `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(
+const LINE_URL = lineMessage(
   "你好，我想聊聊 Video Podcast：我是＿＿，想講的主題是＿＿，現在的狀況是＿＿。"
-)}`;
-const MAIL_URL = `mailto:ciaohuamiaumichiao@gmail.com?subject=${encodeURIComponent("Video Podcast 諮詢")}`;
+);
+const MAIL_URL = mailto("Video Podcast 諮詢");
 
 /* ───────── 節目資料 ───────── */
 

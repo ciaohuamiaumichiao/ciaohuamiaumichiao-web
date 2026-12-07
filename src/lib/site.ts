@@ -14,6 +14,23 @@ export const WEBSITE_ID = `${BASE_URL}/#website`;
 export const GENESIS_ID = `${BASE_URL}/#genesis131`;
 export const CHINGKUANG_ID = `${BASE_URL}/#chingkuang`;
 
+/* 聯絡方式：全站唯一來源。換帳號只改這裡 */
+export const CONTACT = {
+  email: "ciaohuamiaumichiao@gmail.com",
+  lineId: "@097eutou",
+  line: "https://line.me/R/ti/p/@097eutou",
+  instagram: "https://www.instagram.com/ciaohuamiaumichiao",
+  instagramHandle: "@ciaohuamiaumichiao",
+};
+
+/* LINE 官方帳號預填訊息連結 */
+export const lineMessage = (text: string) =>
+  `https://line.me/R/oaMessage/%40097eutou/?${encodeURIComponent(text)}`;
+
+/* Email 連結，可帶主旨 */
+export const mailto = (subject?: string) =>
+  `mailto:${CONTACT.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ""}`;
+
 export const SAME_AS = [
   "https://www.instagram.com/ciaohuamiaumichiao/",
   "https://www.threads.net/@ciaohuamiaumichiao",
@@ -38,7 +55,7 @@ export const personNode = {
   name: "張正杰",
   alternateName: ["Kimi Chang", "Cheng-Chieh Chang", "小花", "小花貓咪叫", "ciaohuamiaumichiao"],
   url: BASE_URL,
-  email: "mailto:ciaohuamiaumichiao@gmail.com",
+  email: `mailto:${CONTACT.email}`,
   jobTitle: "導演",
   image: [PERSON_IMAGE, PERSON_IMAGE_SQUARE],
   description:

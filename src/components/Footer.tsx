@@ -1,3 +1,5 @@
+import { CONTACT } from "@/lib/site";
+
 export function Footer() {
   return (
     <footer className="border-t border-border/30 px-6 py-10">
@@ -9,7 +11,7 @@ export function Footer() {
           導演・剪接・網站：張正杰
         </p>
         <a
-          href="https://www.instagram.com/ciaohuamiaumichiao"
+          href={CONTACT.instagram}
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-[10px] tracking-[0.12em] text-muted transition-colors hover:text-accent-dim"

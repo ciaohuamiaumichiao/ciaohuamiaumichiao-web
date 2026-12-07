@@ -3,6 +3,7 @@
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
 import { IconCamera, IconMic, IconAntenna, IconMonitor, IconCompass } from "./Icons";
+import { CONTACT } from "@/lib/site";
 
 const services = [
   {
@@ -184,7 +185,7 @@ export function Services() {
             </div>
             <div className="mt-6 shrink-0 lg:mt-0">
               <a
-                href="https://line.me/R/ti/p/@097eutou"
+                href={CONTACT.line}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#06C755] px-7 py-3 font-mono text-[10px] uppercase tracking-[0.15em] font-medium text-white transition-opacity hover:opacity-90"

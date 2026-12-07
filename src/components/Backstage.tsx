@@ -2,6 +2,7 @@
 
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
+import { CONTACT } from "@/lib/site";
 
 export function Backstage() {
   return (
@@ -35,7 +36,7 @@ export function Backstage() {
                 了解更多
               </a>
               <a
-                href="https://line.me/R/ti/p/@097eutou"
+                href={CONTACT.line}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#06C755] px-7 py-3 font-mono text-[10px] uppercase tracking-[0.1em] font-medium text-white transition-opacity hover:opacity-90"
