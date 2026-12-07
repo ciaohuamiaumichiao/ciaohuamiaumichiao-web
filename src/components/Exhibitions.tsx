@@ -2,6 +2,7 @@
 
 import { FadeIn } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
+import { OnlineExhibition } from "./OnlineExhibition";
 import { IconCap, IconBoard, IconChurch } from "./Icons";
 
 const profile = [
@@ -276,7 +277,7 @@ export function Exhibitions() {
   return (
     <section id="exhibitions" className="border-t border-border px-6 py-28 lg:py-36">
       <div className="mx-auto max-w-6xl">
-        <SectionSlate index="06" en="Credits" zh="經歷與作品" note="FULL CREDITS" />
+        <SectionSlate index="05" en="Credits" zh="經歷與作品" note="FULL CREDITS" />
 
         {/* Profile — 學歷／教學／教會媒體服事 */}
         <FadeIn delay={0.1}>
@@ -406,6 +407,8 @@ export function Exhibitions() {
             </div>
           </div>
         </FadeIn>
+
+        <OnlineExhibition embedded />
       </div>
     </section>
   );

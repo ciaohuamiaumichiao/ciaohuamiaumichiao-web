@@ -45,3 +45,18 @@ export function SectionSlate({
     </FadeIn>
   );
 }
+
+/* 區塊內的子段落標頭（首頁把「最近在做」併進 About、「線上展廳」併進經歷時用） */
+export function SubSlate({ en, zh, note }: { en: string; zh: string; note?: string }) {
+  return (
+    <FadeIn>
+      <div className="flex items-baseline justify-between gap-6 border-b border-dashed border-border/70 pb-3">
+        <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-accent-dim">{en}</p>
+        {note && (
+          <p className="shrink-0 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">{note}</p>
+        )}
+      </div>
+      <h3 className="mt-6 text-2xl tracking-tight lg:text-3xl">{zh}</h3>
+    </FadeIn>
+  );
+}

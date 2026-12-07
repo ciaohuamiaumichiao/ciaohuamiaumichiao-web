@@ -3,7 +3,7 @@
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
 import { IconCamera, IconMic, IconAntenna, IconMonitor, IconCompass } from "./Icons";
-import { CONTACT } from "@/lib/site";
+import { CONTACT, lineMessage } from "@/lib/site";
 
 const services = [
   {
@@ -21,6 +21,7 @@ const services = [
       { label: "剪接、調色、混音", desc: "改到你點頭，再把檔案交出去" },
     ],
     price: "NT$50,000 起",
+    more: { href: lineMessage("你好，我想問影像製作：我們是＿＿，想拍的是＿＿，預計時間是＿＿。"), label: "LINE 聊聊你的片 →", external: true },
   },
   {
     number: "UNIT 02",
@@ -54,6 +55,7 @@ const services = [
       { label: "直播當天", desc: "導播和攝影團隊都在現場，結束後交錄影檔和紀錄" },
     ],
     price: "單場 NT$60,000 起",
+    more: { href: lineMessage("你好，我想問直播與轉播：活動是＿＿，日期是＿＿，想播到的平台是＿＿。"), label: "LINE 問直播檔期 →", external: true },
   },
   {
     number: "UNIT 04",
@@ -70,6 +72,7 @@ const services = [
       { label: "上線", desc: "之後有問題，隨時找我們" },
     ],
     price: "NT$60,000 起 + 維護方案",
+    more: { href: "/rotation", label: "教會排班系統：看排班陪跑 →" },
   },
 ];
 
@@ -77,7 +80,7 @@ export function Services() {
   return (
     <section id="services" className="border-t border-border px-6 py-28 lg:py-36">
       <div className="mx-auto max-w-6xl">
-        <SectionSlate index="04" en="Services" zh="服務項目" note="RATE CARD" />
+        <SectionSlate index="03" en="Services" zh="服務項目" note="RATE CARD" />
 
         <FadeInStagger className="mt-14 grid gap-5 lg:grid-cols-2">
           {services.map((service) => (
@@ -144,6 +147,9 @@ export function Services() {
                 {"more" in service && service.more && (
                   <a
                     href={service.more.href}
+                    {...("external" in service.more && service.more.external
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
                     className="mt-6 inline-block font-mono text-[10px] tracking-[0.15em] text-accent transition-colors hover:text-foreground"
                   >
                     {service.more.label}

@@ -2,6 +2,7 @@
 
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
 import { SectionSlate } from "./SectionSlate";
+import { Now } from "./Now";
 
 export function About() {
   return (
@@ -82,6 +83,8 @@ export function About() {
             </FadeInStagger>
           </FadeIn>
         </div>
+
+        <Now embedded />
       </div>
     </section>
   );

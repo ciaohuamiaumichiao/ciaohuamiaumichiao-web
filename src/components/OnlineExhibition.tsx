@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
-import { SectionSlate } from "./SectionSlate";
+import { SectionSlate, SubSlate } from "./SectionSlate";
 
 /* 線上展廳：首頁只放入口，完整的展留在自己的網址，開新分頁逛 */
 
@@ -25,11 +25,24 @@ const floors = [
   },
 ];
 
-export function OnlineExhibition() {
-  return (
-    <section id="online" className="border-t border-border px-6 py-28 lg:py-36">
-      <div className="mx-auto max-w-6xl">
-        <SectionSlate index="07" en="Online Exhibition" zh="線上展廳" note="4F & 5F" />
+/* embedded：放在 Exhibitions 區塊裡當子段落（首頁用），不另開 section */
+export function OnlineExhibition({ embedded = false }: { embedded?: boolean } = {}) {
+  const wrap = (children: React.ReactNode) =>
+    embedded ? (
+      <div id="online" className="mt-24 scroll-mt-24">
+        <SubSlate en="Online Exhibition" zh="線上展廳" note="4F & 5F" />
+        {children}
+      </div>
+    ) : (
+      <section id="online" className="border-t border-border px-6 py-28 lg:py-36">
+        <div className="mx-auto max-w-6xl">
+          <SectionSlate index="07" en="Online Exhibition" zh="線上展廳" note="4F & 5F" />
+          {children}
+        </div>
+      </section>
+    );
+  return wrap(
+    <>
 
         <div className="mt-14 grid items-center gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
           <FadeIn>
@@ -88,7 +101,6 @@ export function OnlineExhibition() {
             </FadeInItem>
           ))}
         </FadeInStagger>
-      </div>
-    </section>
+    </>
   );
 }

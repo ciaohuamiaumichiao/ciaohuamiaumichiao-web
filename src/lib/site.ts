@@ -21,6 +21,8 @@ export const CONTACT = {
   line: "https://line.me/R/ti/p/@097eutou",
   instagram: "https://www.instagram.com/ciaohuamiaumichiao",
   instagramHandle: "@ciaohuamiaumichiao",
+  youtube: "https://www.youtube.com/@ciaohuamiaumichiao",
+  threads: "https://www.threads.net/@ciaohuamiaumichiao",
 };
 
 /* LINE 官方帳號預填訊息連結 */

@@ -170,7 +170,7 @@ function PreviewMonitor({ work }: { work: Work }) {
 
 export function SelectedWork({
   items = works,
-  index = "03",
+  index = "02",
   heading = "今年做的事",
 }: {
   items?: Work[];

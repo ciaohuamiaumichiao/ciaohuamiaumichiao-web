@@ -1,7 +1,7 @@
 "use client";
 
 import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
-import { SectionSlate } from "./SectionSlate";
+import { SectionSlate, SubSlate } from "./SectionSlate";
 import { IconMic, IconChat, IconCamera, IconCompass } from "./Icons";
 
 type Tally = "live" | "standby";
@@ -48,11 +48,24 @@ const nowItems: {
   },
 ];
 
-export function Now() {
-  return (
-    <section id="now" className="hud-grid border-t border-border px-6 py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl">
-        <SectionSlate index="02" en="On Air" zh="進行中" note="2026.10" />
+/* embedded：放在 About 區塊裡當子段落（首頁用），不另開 section */
+export function Now({ embedded = false }: { embedded?: boolean } = {}) {
+  const wrap = (children: React.ReactNode) =>
+    embedded ? (
+      <div id="now" className="mt-24 scroll-mt-24">
+        <SubSlate en="On Air" zh="最近在做" note="2026.10" />
+        {children}
+      </div>
+    ) : (
+      <section id="now" className="hud-grid border-t border-border px-6 py-20 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <SectionSlate index="02" en="On Air" zh="進行中" note="2026.10" />
+          {children}
+        </div>
+      </section>
+    );
+  return wrap(
+    <>
 
         <FadeInStagger className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {nowItems.map((item) => {
@@ -111,7 +124,6 @@ export function Now() {
             Tally：<span className="text-live">紅</span> 播出中 ／ <span className="text-accent">藍綠</span> 待命
           </p>
         </FadeIn>
-      </div>
-    </section>
+    </>
   );
 }

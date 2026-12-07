@@ -33,7 +33,7 @@ export function Showreel() {
   return (
     <section id="showreel" className="border-t border-border px-6 py-28 lg:py-36">
       <div className="mx-auto max-w-6xl">
-        <SectionSlate index="05" en="Program" zh="作品影像" note="PGM · YOUTUBE" />
+        <SectionSlate index="04" en="Program" zh="作品影像" note="PGM · YOUTUBE" />
 
         <FadeIn delay={0.2}>
           {/* 監視器框 */}
