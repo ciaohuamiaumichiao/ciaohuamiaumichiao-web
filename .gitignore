@@ -55,3 +55,11 @@ content/_sources/**/*.wav
 content/_sources/**/*.mov
 content/_sources/**/*.mp4
 content/_sources/**/*.m4a
+
+# 生成圖、截圖不入庫（放 Obsidian／iCloud）
+content/_sources/**/*.png
+content/_sources/**/*.jpg
+content/_sources/**/*.jpeg
+
+# 瀏覽器自動化紀錄
+.playwright-mcp/
