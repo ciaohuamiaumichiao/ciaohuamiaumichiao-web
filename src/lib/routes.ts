@@ -35,7 +35,7 @@ export const PAGES: SitePage[] = [
     updated: "2026-12-25",
     priority: 0.8,
     changeFrequency: "yearly",
-    llms: "作品頁：靈糧山莊 2026 聖誕節《找到 Wonderland》，張正杰任遊行導演與大螢幕影像，含遊行天色、開演前短片《尋錶任務》、舞台劇《晨光之前》LED 背景與煙火秀的做法",
+    llms: "作品頁：靈糧山莊 2026 聖誕節《找到 Wonderland》，張正杰任聖誕節導演與大螢幕影像，含遊行天色、開演前短片《尋錶任務》、舞台劇《晨光之前》LED 背景與煙火秀的做法",
   },
   {
     path: "/podcast",

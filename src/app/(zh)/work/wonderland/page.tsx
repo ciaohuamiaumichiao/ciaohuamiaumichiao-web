@@ -8,12 +8,12 @@ import { BASE_URL, PERSON_ID, WEBSITE_ID } from "@/lib/site";
 const PAGE_URL = `${BASE_URL}/work/wonderland`;
 const TITLE = "找到 Wonderland：聖誕遊行與大螢幕影像";
 const DESCRIPTION =
-  "靈糧山莊 2026 聖誕節，張正杰（小花）擔任遊行導演，也做開演前短片《尋錶任務》、舞台劇《晨光之前》的 LED 背景和結尾的煙火秀，把大會堂變成一座遊樂園。";
+  "靈糧山莊 2026 聖誕節，張正杰（小花）擔任聖誕節導演，也做開演前短片《尋錶任務》、舞台劇《晨光之前》的 LED 背景和結尾的煙火秀，把大會堂變成一座遊樂園。";
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE}｜小花貓咪叫 張正杰` },
   description: DESCRIPTION,
-  keywords: ["聖誕遊行", "LED 大螢幕背景", "舞台影像設計", "教會聖誕節", "遊行導演", "舞台劇背景", "ProPresenter", "靈糧山莊", "張正杰"],
+  keywords: ["聖誕遊行", "LED 大螢幕背景", "舞台影像設計", "教會聖誕節", "聖誕節導演", "舞台劇背景", "ProPresenter", "靈糧山莊", "張正杰"],
   alternates: { canonical: PAGE_URL },
   openGraph: { title: TITLE, description: DESCRIPTION, url: PAGE_URL, type: "article", locale: "zh_TW" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },

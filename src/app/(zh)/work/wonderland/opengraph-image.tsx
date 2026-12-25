@@ -10,7 +10,7 @@ export default function Image() {
     kicker: "PARADE · LED WALL · 2026.12",
     title: "找到 Wonderland",
     subtitle: "把大會堂變成一座遊樂園",
-    footer: ["遊行導演", "大螢幕影像", "靈糧山莊 2026 聖誕節"],
+    footer: ["聖誕節導演", "大螢幕影像", "靈糧山莊 2026 聖誕節"],
     timecode: "TC 01:00:00:00",
   });
 }

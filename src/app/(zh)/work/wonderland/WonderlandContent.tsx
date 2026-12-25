@@ -39,7 +39,8 @@ const dramaScenes = [
 ];
 
 const credits = [
-  ["遊行導演・大螢幕影像", "張正杰（小花）"],
+  ["聖誕節導演・大螢幕影像", "張正杰（小花）"],
+  ["節目總導演", "凱帆"],
   ["演出", "靈糧山莊 2026 聖誕節《找到 Wonderland》"],
   ["遊行", "兒童方舟、JD 舞團、愛麗絲舞蹈組、詩班、主持與團康"],
   ["戲劇", "舞台劇《晨光之前》劇組"],
@@ -165,7 +166,7 @@ export function WonderlandContent() {
         <div className="mx-auto max-w-6xl">
           <p className="font-mono text-[10px] tracking-[0.12em] text-accent">靈糧山莊 2026 聖誕節</p>
           <h1 className="mt-5 text-5xl leading-[1.15] tracking-tight lg:text-7xl">找到 Wonderland</h1>
-          <p className="mt-4 text-lg text-muted lg:text-xl">遊行導演・大螢幕影像</p>
+          <p className="mt-4 text-lg text-muted lg:text-xl">聖誕節導演・大螢幕影像</p>
 
           <div className="relative mt-10 aspect-[2882/1360] overflow-hidden border border-border/60">
             <Image
