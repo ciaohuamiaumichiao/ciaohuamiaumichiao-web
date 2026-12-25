@@ -105,8 +105,7 @@ export function SelectedWork({
                   {work.href && (
                     <a
                       href={work.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      {...(work.href.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
                       className="mt-4 inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.05em] text-accent/70 transition-colors hover:text-accent"
                     >
                       {work.linkLabel}

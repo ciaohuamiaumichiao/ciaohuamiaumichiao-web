@@ -69,6 +69,7 @@ content/
 
 ```
 /                         首頁（10 區）
+├─ /work/wonderland       作品頁：找到 Wonderland（2026 聖誕節遊行與大螢幕影像）
 ├─ /podcast               Video Podcast 製作與陪跑
 ├─ /companion             影像陪伴計畫
 ├─ /rotation              排班陪跑（教會排班系統）

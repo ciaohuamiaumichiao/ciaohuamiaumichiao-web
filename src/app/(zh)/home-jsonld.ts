@@ -21,6 +21,15 @@ const works = [
     url: "https://dreams.org.tw/%E5%A4%A2%E6%83%B3%E6%B6%88%E6%81%AF/20%E9%80%B1%E5%B9%B4%E5%8F%AA%E7%82%BA%E9%81%87%E8%A6%8B%E4%BD%A0/",
   },
   {
+    "@type": "CreativeWork",
+    name: "找到 Wonderland",
+    description: "靈糧山莊 2026 聖誕節的遊行與大螢幕影像，張正杰任遊行導演。遊行 19 分 08 秒，另含開演前短片、舞台劇 LED 背景與煙火秀，12 月 24、25 日兩場。",
+    dateCreated: "2026-12",
+    inLanguage: "zh-Hant",
+    contributor: director,
+    url: `${BASE_URL}/work/wonderland`,
+  },
+  {
     "@type": "PodcastSeries",
     name: "Mission On Air 宣教事",
     description:
@@ -77,7 +86,7 @@ const faqs: [string, string][] = [
   ],
   [
     "張正杰 2026 年做了哪些作品？",
-    "2026 年執導夢想之家教育基金會 20 週年徒步紀錄片《只為遇見你》（60 分鐘，11 月 13 日首映）；製作 Video Podcast「Mission On Air 宣教事」（第二季 10 月 26 日開播）與青少年談話節目「放學後 SHOW」；統籌桃園、新竹、台中、台南、澎湖五場城市禱告會多平台轉播，五場都沒有中斷；也做跑者肌地跑步路線系列、遠鄉閃閃 208 頁攝影合輯，3 月策展「Backstage is a WORLD」攝影展。",
+    "2026 年執導夢想之家教育基金會 20 週年徒步紀錄片《只為遇見你》（60 分鐘，11 月 13 日首映）；製作 Video Podcast「Mission On Air 宣教事」（第二季 10 月 26 日開播）與青少年談話節目「放學後 SHOW」；統籌桃園、新竹、台中、台南、澎湖五場城市禱告會多平台轉播，五場都沒有中斷；也做跑者肌地跑步路線系列、遠鄉閃閃 208 頁攝影合輯，3 月策展「Backstage is a WORLD」攝影展；12 月擔任靈糧山莊聖誕節《找到 Wonderland》遊行導演，並製作大螢幕影像。",
   ],
   [
     "可以找張正杰做哪些案子？",

@@ -4,7 +4,7 @@ import { FadeIn, FadeInStagger, FadeInItem } from "./FadeIn";
 import { SectionSlate, SubSlate } from "./SectionSlate";
 import { IconMic, IconChat, IconCamera, IconCompass } from "./Icons";
 
-type Tally = "live" | "standby";
+type Tally = "live" | "standby" | "wrapped";
 
 const nowItems: {
   tally: Tally;
@@ -39,11 +39,11 @@ const nowItems: {
     icon: IconCamera,
   },
   {
-    tally: "standby",
-    status: "12 月",
+    tally: "wrapped",
+    status: "12/24・12/25",
     title: "聖誕節遊樂園 開場遊行",
-    detail: "聖誕節遊樂園的開場遊行，這次我當遊行導演，會有一群動物從挪亞方舟裡走出來喔～",
-    href: null,
+    detail: "兩場都演完了！動物從挪亞方舟裡走出來，大螢幕從日落走到樂園關門，整理成一頁了，來看看喔～",
+    href: "/work/wonderland",
     icon: IconCompass,
   },
 ];
@@ -70,6 +70,7 @@ export function Now({ embedded = false }: { embedded?: boolean } = {}) {
         <FadeInStagger className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {nowItems.map((item) => {
             const isLive = item.tally === "live";
+            const isWrapped = item.tally === "wrapped";
             const card = (
               <div className="frame-marks h-full border border-border/50 bg-surface/60 p-6 transition-all duration-300 hover:border-accent/40 hover:shadow-[0_0_32px_-12px_var(--accent)]">
                 <div className="flex items-center justify-between gap-3">
@@ -80,16 +81,16 @@ export function Now({ embedded = false }: { embedded?: boolean } = {}) {
                       )}
                       <span
                         className={`relative inline-flex h-1.5 w-1.5 rounded-full ${
-                          isLive ? "bg-live" : "standby-pulse bg-accent"
+                          isLive ? "bg-live" : isWrapped ? "bg-muted" : "standby-pulse bg-accent"
                         }`}
                       />
                     </span>
                     <span
                       className={`font-mono text-[9px] uppercase tracking-[0.2em] ${
-                        isLive ? "text-live" : "text-accent"
+                        isLive ? "text-live" : isWrapped ? "text-muted" : "text-accent"
                       }`}
                     >
-                      {isLive ? "Live" : "Standby"}
+                      {isLive ? "Live" : isWrapped ? "Wrapped" : "Standby"}
                     </span>
                   </div>
                   <span className="font-mono text-[9px] tracking-[0.1em] text-muted">
@@ -108,7 +109,7 @@ export function Now({ embedded = false }: { embedded?: boolean } = {}) {
             return (
               <FadeInItem key={item.title} className="group">
                 {item.href ? (
-                  <a href={item.href} target="_blank" rel="noopener noreferrer" className="block h-full">
+                  <a href={item.href} {...(item.href.startsWith("/") ? {} : { target: "_blank", rel: "noopener noreferrer" })} className="block h-full">
                     {card}
                   </a>
                 ) : (
@@ -121,7 +122,7 @@ export function Now({ embedded = false }: { embedded?: boolean } = {}) {
 
         <FadeIn delay={0.3}>
           <p className="mt-6 text-right font-mono text-[9px] uppercase tracking-[0.15em] text-muted/60">
-            Tally：<span className="text-live">紅</span> 播出中 ／ <span className="text-accent">藍綠</span> 待命
+            Tally：<span className="text-live">紅</span> 播出中 ／ <span className="text-accent">藍綠</span> 待命 ／ 灰 演完了
           </p>
         </FadeIn>
     </>

@@ -38,6 +38,20 @@ const PROJECTS = {
       slate: "PREMIERE · 11.13",
     },
   },
+  "wonderland": {
+    year: "2026",
+    href: "/work/wonderland",
+    image: "/images/wonderland/hero.webp",
+    zh: {
+      category: "遊行・舞台影像",
+      title: "找到 Wonderland",
+      role: "遊行導演・大螢幕影像｜靈糧山莊 2026 聖誕節",
+      description:
+        "把大會堂變成一座遊樂園，我當遊行導演，做著做著，開演前的短片、舞台劇的背景、最後的煙火，也都變成我們這邊的事了。遊行 19 分 08 秒，大螢幕從日落一路走到樂園關門，角色跟真人一樣大，從旁邊走進來，演完再自己走回去。12/24、12/25 兩場。",
+      linkLabel: "看完整作品",
+      slate: null,
+    },
+  },
   "mission-on-air": {
     year: "2026",
     href: "https://missionair.genesis131.com",
@@ -208,7 +222,7 @@ const PROJECTS = {
 
 type ProjectId = keyof typeof PROJECTS;
 
-const ZH_ORDER: ProjectId[] = ["house-of-dream","mission-on-air","afterschool-show","city-prayer","running-routes","editing-workflow","yuanxiang","backstage-world"];
+const ZH_ORDER: ProjectId[] = ["house-of-dream","wonderland","mission-on-air","afterschool-show","city-prayer","running-routes","editing-workflow","yuanxiang","backstage-world"];
 const EN_ORDER: ProjectId[] = ["house-of-dream","mission-on-air","afterschool-show","city-prayer","editing-workflow","running-routes","mackay-145","backstage-world"];
 
 /* 依語言組出 SelectedWork 要的清單，編號 E01、E02… 照順序自動產生 */
