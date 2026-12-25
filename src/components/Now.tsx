@@ -32,9 +32,9 @@ const nowItems: {
   },
   {
     tally: "standby",
-    status: "11/13 首映",
+    status: "巡演・參展準備中",
     title: "《只為遇見你》紀錄片",
-    detail: "跟著夢想之家一起走了 348 公里，現在正在剪最後一版，11/13 在真道教會首映，等你來看！",
+    detail: "片子完成了！跟著夢想之家一起走了 348 公里，接下來要去企業巡演，也正在準備參展喔",
     href: "https://dreams.org.tw/%E5%A4%A2%E6%83%B3%E6%B6%88%E6%81%AF/20%E9%80%B1%E5%B9%B4%E5%8F%AA%E7%82%BA%E9%81%87%E8%A6%8B%E4%BD%A0/",
     icon: IconCamera,
   },
@@ -53,13 +53,13 @@ export function Now({ embedded = false }: { embedded?: boolean } = {}) {
   const wrap = (children: React.ReactNode) =>
     embedded ? (
       <div id="now" className="mt-24 scroll-mt-24">
-        <SubSlate en="On Air" zh="最近在做" note="2026.10" />
+        <SubSlate en="On Air" zh="最近在做" note="2026.12" />
         {children}
       </div>
     ) : (
       <section id="now" className="hud-grid border-t border-border px-6 py-20 lg:py-28">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="02" en="On Air" zh="進行中" note="2026.10" />
+          <SectionSlate index="02" en="On Air" zh="進行中" note="2026.12" />
           {children}
         </div>
       </section>
