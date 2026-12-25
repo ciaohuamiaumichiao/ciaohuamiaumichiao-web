@@ -11,6 +11,7 @@ import { lineMessage } from "@/lib/site";
    畫面都從現場播放的檔案擷取，只留大螢幕看得到的範圍；不放彩排和現場照片（有小朋友入鏡）。 */
 
 const IMG = "/images/wonderland";
+const SHOW_ID = "UXfNhXRLbA4"; /* 整場錄影，台北靈糧堂頻道 */
 const LINE_URL = lineMessage("你好，我想問舞台大螢幕影像：活動是＿＿，日期是＿＿，場地是＿＿。");
 
 const stats = [
@@ -154,6 +155,58 @@ function Clip({ src, poster, label }: { src: string; poster: string; label: stri
   );
 }
 
+/* 整場錄影：先放縮圖，按了才載入 YouTube */
+function FullShow() {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <figure className="mt-16 lg:mt-20">
+      <div className="relative aspect-video overflow-hidden border border-border/60 bg-black">
+        {playing ? (
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${SHOW_ID}?autoplay=1&rel=0`}
+            title="《找到 Wonderland》整場錄影"
+            className="absolute inset-0 h-full w-full"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        ) : (
+          <button
+            type="button"
+            onClick={() => setPlaying(true)}
+            className="group absolute inset-0 h-full w-full"
+            aria-label="播放《找到 Wonderland》整場錄影"
+          >
+            <Image
+              src={`${IMG}/yt-full-show.webp`}
+              alt="《找到 Wonderland》整場錄影的封面：穿紅大衣的小女孩拿著氣球，跑向雪地裡的遊樂園"
+              fill
+              sizes="(min-width: 1152px) 1104px, 100vw"
+              className="object-cover transition-transform duration-700 group-hover:scale-[1.02] motion-reduce:transition-none"
+            />
+            <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/40 bg-black/45 backdrop-blur-sm transition-colors duration-300 group-hover:border-accent group-hover:bg-accent/80">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" className="ml-1 text-white" aria-hidden>
+                <path d="M7 4.5v15l13-7.5z" />
+              </svg>
+            </span>
+          </button>
+        )}
+      </div>
+      <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-[13px] text-muted">
+        <span>整場節目的錄影，放在台北靈糧堂的 YouTube 頻道。</span>
+        <a
+          href={`https://youtu.be/${SHOW_ID}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="transition-colors hover:text-accent"
+        >
+          到 YouTube 看
+        </a>
+      </figcaption>
+    </figure>
+  );
+}
+
 const P = ({ children }: { children: React.ReactNode }) => (
   <p className="text-[15px] leading-[1.95] text-foreground/85">{children}</p>
 );
@@ -200,6 +253,8 @@ export function WonderlandContent() {
               ))}
             </dl>
           </div>
+
+          <FullShow />
         </div>
       </section>
 

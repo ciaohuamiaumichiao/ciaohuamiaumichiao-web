@@ -43,6 +43,15 @@ const jsonLd = {
       inLanguage: "zh-Hant",
       contributor: { "@id": PERSON_ID },
       image: `${BASE_URL}/images/wonderland/hero.webp`,
+      subjectOf: {
+        "@type": "VideoObject",
+        name: "台北靈糧堂【找到・Wonderland】聖誕節 Big Day｜2026",
+        description: "靈糧山莊 2026 聖誕節《找到 Wonderland》整場錄影，在台北靈糧堂 YouTube 頻道。",
+        thumbnailUrl: `${BASE_URL}/images/wonderland/yt-full-show.webp`,
+        uploadDate: "2026-12-25T19:45:00+08:00",
+        url: "https://youtu.be/UXfNhXRLbA4",
+        embedUrl: "https://www.youtube.com/embed/UXfNhXRLbA4",
+      },
     },
   ],
 };
