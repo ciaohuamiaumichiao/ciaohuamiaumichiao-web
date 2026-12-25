@@ -22,20 +22,20 @@ const stats = [
 
 /* 天色五格：遊行那一條影片裡的時間 */
 const skies = [
-  { src: "sky-1.webp", at: "開演前", name: "日落前", note: "觀眾還在找位子，太陽還沒下去" },
-  { src: "sky-2.webp", at: "0:01", name: "晚霞", note: "小朋友扮的動物，跟著挪亞走出來" },
-  { src: "sky-3.webp", at: "4:25", name: "點燈", note: "小紅帽上台，廣場的燈都亮了" },
-  { src: "sky-4.webp", at: "9:02", name: "藍色時刻", note: "愛麗絲那段，星星開始出來" },
-  { src: "sky-5.webp", at: "14:04", name: "晚上九點半", note: "紅心皇后帶大家玩遊戲，樂園準備關門" },
+  { src: "sky-1.webp", at: "開演前", name: "日落前", note: "觀眾還在找位子，太陽也還沒下山" },
+  { src: "sky-2.webp", at: "0:01", name: "晚霞", note: "孩子們扮成動物，跟著挪亞走出方舟" },
+  { src: "sky-3.webp", at: "4:25", name: "點燈", note: "小紅帽上台，廣場的燈都亮了起來" },
+  { src: "sky-4.webp", at: "9:02", name: "藍色時刻", note: "輪到愛麗絲，天上有了幾顆星星" },
+  { src: "sky-5.webp", at: "14:04", name: "晚上九點半", note: "紅心皇后還在帶大家玩，樂園快關門了" },
 ];
 
 const dramaScenes = [
-  { src: "drama-office.webp", name: "遊樂園警察辦公室", note: "窗外一直在下雨" },
-  { src: "drama-gate.webp", name: "晨光園區入口", note: "荒廢很久的舊園區" },
-  { src: "drama-mirror.webp", name: "鏡子迷宮", note: "音樂走到 2 分 37 秒，鏡子會碎掉" },
-  { src: "drama-tunnel.webp", name: "時光隧道", note: "光一圈一圈往觀眾這邊過來" },
-  { src: "drama-hospital.webp", name: "醫院走廊", note: "病房的門會自己慢慢關上" },
-  { src: "drama-pavilion.webp", name: "微光許願亭", note: "雨打在玻璃屋頂上，再順著流下來" },
+  { src: "drama-office.webp", name: "遊樂園警察辦公室", note: "窗外的雨一直沒有停" },
+  { src: "drama-gate.webp", name: "晨光園區入口", note: "荒廢了很久的舊園區" },
+  { src: "drama-mirror.webp", name: "鏡子迷宮", note: "音樂走到兩分三十七秒，鏡子就碎了" },
+  { src: "drama-tunnel.webp", name: "時光隧道", note: "光一圈一圈，往觀眾這邊過來" },
+  { src: "drama-hospital.webp", name: "醫院走廊", note: "病房的門，自己慢慢關上" },
+  { src: "drama-pavilion.webp", name: "微光許願亭", note: "雨打在玻璃屋頂上，順著玻璃流下來" },
 ];
 
 const credits = [
@@ -181,10 +181,10 @@ export function WonderlandContent() {
           <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-16">
             <div className="space-y-5">
               <P>
-                今年聖誕節，靈糧山莊把大會堂變成一座遊樂園，觀眾一進門就是遊客，會有一群動物從挪亞方舟裡走出來，後面跟著小紅帽、愛麗絲，還有一個脾氣不太好的紅心皇后。
+                十二月，靈糧山莊的大會堂成了一座遊樂園，推門進來的人都算是遊客。一群動物從挪亞的方舟裡走出來，小紅帽跟在後面，然後是愛麗絲，最後才輪到那位脾氣不太好的紅心皇后。
               </P>
               <P>
-                我本來是來當遊行導演的，做著做著，開演前的短片、遊行後面那齣戲的背景、最後的煙火，也都變成我們這邊的事了，哈。12/24 晚上一場，12/25 下午一場，這一頁把大螢幕上的東西整理給你看。
+                起初我只是來當遊行導演的。後來多了開演前的短片，多了遊行之後那齣戲的背景，再後來，連遊行結尾的煙火也一併做了。二十四日晚上一場，二十五日下午一場。戲散了，我把大螢幕上的那些畫面收在這裡。
               </P>
             </div>
             <dl className="border-t border-border/60">
@@ -205,10 +205,10 @@ export function WonderlandContent() {
       {/* 天色 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="01" en="Parade" zh="一場遊行，從日落走到關門" note="按一下換天色" />
+          <SectionSlate index="01" en="Parade" zh="從日落，走到關門" note="按一下換天色" />
           <div className="mt-8 max-w-3xl">
             <P>
-              遊行從頭到尾都在同一個廣場，所以我們不換背景，只換天色。小朋友出場的時候是晚霞，隊伍開始繞場，燈就一區一區亮起來，等小紅帽跳完，天慢慢變成藍色，走到紅心皇后帶大家玩遊戲，已經是晚上九點半，樂園要關門了。
+              遊行從頭到尾都在同一個廣場上，我們沒有換背景，只讓天色慢慢地走。孩子們出場的時候，天邊還有晚霞。隊伍繞著會場走，廣場的燈一區一區亮起來，等小紅帽跳完舞，天已經轉成很深的藍了。紅心皇后帶大家玩遊戲的時候，樂園裡是晚上九點半，再過一會兒就要關門。
             </P>
           </div>
           <div className="mt-12">
@@ -220,14 +220,14 @@ export function WonderlandContent() {
       {/* 眼睛高度 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="02" en="Eye level" zh="坐在台下，看起來要像真的" />
+          <SectionSlate index="02" en="Eye level" zh="觀眾的眼睛" />
           <div className="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="space-y-5">
               <P>
-                第一版背景做完，我們放了一個跟演員一樣高的人上去看，就很像站在一張照片前面。後來拿大會堂的 3D 模型來算，平面層 621 個座位，一個一個算眼睛的高度，平均只比舞台面高 39 公分。
+                第一版背景畫得其實不難看。後來我們在電腦裡搭了一座同樣的舞台，放一個一百七十公分的人上去，才發現他像是站在一張很大的照片前面。於是回頭去算觀眾的眼睛。平面層六百二十一個座位，一個一個算過，平均只比舞台高三十九公分。
               </P>
               <P>
-                所以整個樂園的地平線就放在那裡，門畫成真的門那麼高，路燈就是路燈的高度，地板接著舞台一路往後延伸，演員走上去，才會像是走進那個地方。
+                樂園的地平線，就放在那個高度。門照真的門那麼高，路燈照真的路燈那麼高，地板接著舞台往後鋪，一直鋪到很遠的地方。演員走上去，看起來就像走進了樂園。
               </P>
             </div>
             <figure>
@@ -252,7 +252,7 @@ export function WonderlandContent() {
                   170 公分
                 </span>
               </div>
-              <figcaption className="mt-3 text-[12px] text-muted">照實際比例標上去的，白色的人是演員的大小。</figcaption>
+              <figcaption className="mt-3 text-[12px] text-muted">照實際比例標的。白色的人，就是演員站上去的大小。</figcaption>
             </figure>
           </div>
         </div>
@@ -261,16 +261,16 @@ export function WonderlandContent() {
       {/* 尋錶任務 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="03" en="Pre-show" zh="開演前，白兔的錶不見了" note="無聲片段" />
+          <SectionSlate index="03" en="Pre-show" zh="白兔的錶不見了" note="無聲片段" />
           <div className="mt-10">
             <Clip src="watch.mp4" poster="poster-watch.webp" label="《尋錶任務》第一集片段，白兔找不到錶，挪亞、小紅帽和紅心皇后陸續進場" />
           </div>
           <div className="mt-10 grid gap-x-16 gap-y-5 lg:grid-cols-2">
             <P>
-              開演前總是要提醒大家，不要在會堂裡吃東西、不要用包包佔位子、手機關靜音。這種話用念的，大概沒有人在聽，所以我們把它寫成一個故事：白兔開遊行用的那支錶不見了，紅心皇后跑來辦案，第一道命令就是，從現在開始，會堂裡面不准吃東西！
+              戲開演以前，總有些話非說不可。會堂裡請不要吃東西，不要用包包佔位子，手機記得關靜音。這些話若是照著念，大概沒有幾個人會聽進去，我們就把它寫進一個故事裡：白兔弄丟了開遊行要用的那支錶，紅心皇后趕來辦案，頭一道命令便是，從現在開始，會堂裡面不准吃東西。
             </P>
             <P>
-              第一集、四支倒數快報，再加上最後一分鐘的破案，一共六支，聲音全部都是真人錄的。白兔本來佔滿整個畫面，我看了只想問，為什麼兔子還是這麼大一隻？後來改成跟真人一樣的比例，白兔 135 公分，從旁邊走進來，講完再自己走回去，沒有特寫也沒有切鏡頭，就像真的在台上演戲。
+              短片一共六支，聲音都是真人錄的。白兔起先大得佔滿整個畫面，我看了只想問，為什麼兔子還是這麼大一隻。後來把兔子縮回一百三十五公分，讓牠從旁邊走進來，把話說完，再自己走回去。沒有特寫，也不切鏡頭，就當牠是台上的一個演員。
             </P>
           </div>
         </div>
@@ -279,10 +279,10 @@ export function WonderlandContent() {
       {/* 戲劇 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="04" en="Before the Dawn" zh="遊行結束，開始下雨" note="舞台劇《晨光之前》" />
+          <SectionSlate index="04" en="Before the Dawn" zh="遊行散了，開始下雨" note="舞台劇《晨光之前》" />
           <div className="mt-8 max-w-3xl">
             <P>
-              煙火放完，燈全暗，接著就是舞台劇《晨光之前》。同一座樂園，這時候已經打烊了，外面在下雨，有人不見了。這齣戲的背景都是會動的，也都等著演員，台詞講到了、音樂走到了，畫面才會往下走。
+              煙火放完，燈全暗了，接著是舞台劇《晨光之前》。還是在遊樂園裡，聖誕夜快十點，外頭下著雨，有一位白天來玩的阿姨到現在還沒有回家。這齣戲的背景都會動，也都會等。台詞說到那裡，音樂走到那裡，畫面才往下走。
             </P>
           </div>
 
@@ -305,7 +305,7 @@ export function WonderlandContent() {
           <div className="mt-16 grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14">
             <Clip src="sign.mp4" poster="poster-sign.webp" label="手電筒照到「晨光園區」招牌" />
             <P>
-              這一段演員拿著手電筒找路，可是 LED 自己會發光，真的手電筒照上去，根本看不出來。所以光圈是做在螢幕裡面的，演員手一抬，影視同工按下去，招牌就亮了。
+              有一場戲，演員要拿著手電筒在雨夜裡找路。LED 自己會發光，真的手電筒照上去，幾乎什麼也看不出來。我們只好把那圈光畫進螢幕裡。演員的手抬起來，後台的同工跟著按下去，「晨光園區」四個字就亮了。
             </P>
           </div>
         </div>
@@ -314,13 +314,13 @@ export function WonderlandContent() {
       {/* 煙火 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="05" en="Fireworks" zh="在室內放一場煙火" note="無聲片段" />
+          <SectionSlate index="05" en="Fireworks" zh="屋子裡的煙火" note="無聲片段" />
           <div className="mt-10">
             <Clip src="fireworks.mp4" poster="poster-fireworks.webp" label="遊行結尾的煙火秀" />
           </div>
           <div className="mt-10 max-w-3xl">
             <P>
-              為了這一分多鐘，我們找了赤川花火大會和迪士尼的煙火來學，用程式把兩支影片將近八萬格全部掃過一遍，看一朵煙火要多久才開到最大、多久會暗下來。日式的是一層一層往上疊，迪士尼喜歡左右對稱，還會讓煙霧發亮，最後我們兩種都用了，每一朵都是用程式畫出來的。
+              煙火只有一分多鐘。為了這一分多鐘，我們找來赤川花火大會和迪士尼的煙火，用程式把將近八萬格畫面從頭看過一遍，看一朵煙火要多久才完全張開，又要多久才暗下去。日本的煙火一層疊著一層往上走，迪士尼喜歡左右對稱，連煙霧都是亮的。我們兩種都學了一點，每一朵都是用程式畫的。
             </P>
           </div>
         </div>
@@ -329,13 +329,13 @@ export function WonderlandContent() {
       {/* 怎麼做 */}
       <section className="border-t border-border px-6 py-24 lg:py-32">
         <div className="mx-auto max-w-6xl">
-          <SectionSlate index="06" en="Backstage" zh="後台那一條時間" />
+          <SectionSlate index="06" en="Backstage" zh="後台的十九分鐘" />
           <div className="mt-10 grid gap-x-16 gap-y-5 lg:grid-cols-2">
             <P>
-              小朋友就定位，影視同工按下去，接下來 19 分 08 秒，音樂、畫面、燈光就一路往前走。因為燈光的時間碼跟音樂、畫面放在同一個檔案裡，69 個燈光點都是一個一個對在音樂上的。
+              孩子們站定了，影視同工按下播放，往後十九分零八秒，音樂、畫面和燈光就一起往前走。燈光的時間碼跟它們收在同一個檔案裡，六十九個燈光點，是一個一個對著音樂排的。
             </P>
             <P>
-              這次用了很多 AI 工具，廣場的底圖、角色的造型、繞場的音樂都是這樣開始的。天色怎麼走、誰從哪邊進場、雨要下在玻璃的哪一面，還是我們一格一格看著調的。角色的聲音本來也是 AI，後來全部換成真人重錄，講起話來就有台灣味了。
+              這次用了不少 AI 工具，廣場的底圖、角色的造型、繞場的音樂，都是從那裡開始的。至於天色怎麼暗下來，誰從哪一邊進場，雨該落在玻璃的哪一面，還是得一格一格看著調。角色的聲音原先也是 AI 做的，後來全部請真人重錄，聽起來才像身邊的人在講話。
             </P>
           </div>
 
@@ -351,9 +351,9 @@ export function WonderlandContent() {
           </FadeIn>
 
           <div className="mt-20 max-w-3xl">
-            <h2 className="text-3xl tracking-tight lg:text-4xl">你們也有一面大螢幕嗎？</h2>
+            <h2 className="text-3xl tracking-tight lg:text-4xl">如果你們也有一面大螢幕</h2>
             <p className="mt-5 text-[15px] leading-[1.95] text-foreground/85">
-              不管是教會的聖誕節、舞台劇，還是活動，螢幕很大卻不知道要放什麼，都可以來聊聊。
+              也許是教會的聖誕節，也許是一齣舞台劇。螢幕掛在那裡，還沒想好要放些什麼，就寫個訊息給我，我們慢慢聊。
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
               <a
@@ -362,7 +362,7 @@ export function WonderlandContent() {
                 rel="noopener noreferrer"
                 className="border border-accent bg-accent/10 px-6 py-3 text-[14px] text-foreground transition-colors hover:bg-accent hover:text-background"
               >
-                用 LINE 聊聊
+                寫 LINE 給我
               </a>
               <Link href="/#work" className="text-[14px] text-muted transition-colors hover:text-accent">
                 看其他作品
